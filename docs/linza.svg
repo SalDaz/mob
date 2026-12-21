@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="214" viewBox="0 0 960 214" role="img" aria-labelledby="title">
+<title id="title">Линза — вопросы с экрана, ответы по материалам</title>
+<defs><linearGradient id="g" x2="1" y2=".3"><stop stop-color="#0B3834"/><stop offset="1" stop-color="#145E54"/></linearGradient></defs>
+<rect width="960" height="214" rx="24" fill="url(#g)"/>
+<g fill="none" stroke="#d2ffac" stroke-width="10" stroke-linecap="round">
+ <circle cx="97" cy="100" r="39"/><path d="M125 128l27 27 M85 100h24"/>
+</g>
+<g font-family="Segoe UI, Arial, sans-serif" fill="white">
+ <text x="192" y="106" font-size="66" font-weight="700">Линза</text>
+ <text x="195" y="153" font-size="25" fill="#d7ede7">Вопросы с экрана, ответы по материалам</text>
+</g>
+<g transform="rotate(-9 830 110)" fill="none" stroke="#95dac7" stroke-width="3">
+ <rect x="754" y="10" width="132" height="230" rx="20"/>
+ <path d="M800 27h36M774 62h91M774 80h74M774 98h82"/>
+ <rect x="781" y="125" width="152" height="61" rx="14" fill="#ceffa6" stroke="none"/>
+ <path d="M801 154l8 8 14-18M840 148h71M840 162h50" stroke-linecap="round" stroke="#104741" stroke-width="5"/>
+</g></svg>

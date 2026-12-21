@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup>
+<TargetFramework>net9.0-windows10.0.19041.0</TargetFramework>
+<OutputType>WinExe</OutputType>
+<UseWindowsForms>true</UseWindowsForms>
+<ImplicitUsings>enable</ImplicitUsings>
+<Nullable>enable</Nullable>
+<RuntimeIdentifier>win-x64</RuntimeIdentifier>
+<PublishSingleFile>true</PublishSingleFile>
+<SelfContained>false</SelfContained>
+</PropertyGroup>
+<ItemGroup>
+<FrameworkReference Include="Microsoft.AspNetCore.App" />
+<PackageReference Include="PdfPig" Version="0.1.11" />
+<PackageReference Include="QRCoder" Version="1.6.0" />
+</ItemGroup>
+</Project>
