@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/linza.svg" alt="Линза — вопросы с экрана, ответы по материалам" width="100%"></p>
 
 <p align="center">
-  <strong><a href="https://github.com/kuzmichi/Linza/releases/latest">Скачать Линзу</a></strong>
+  <strong><a href="https://github.com/SalDaz/mob/releases/tag/v1.3-android9">Скачать Линзу для Android 9</a></strong>
   · <a href="#start">Первый запуск</a>
   · <a href="#controls">Управление</a>
   · <a href="#privacy">Данные</a>
@@ -20,13 +20,13 @@
 
 | Устройство | Загрузка | Требования |
 |---|---|---|
-| Телефон | [Lens-1.3.apk](https://github.com/kuzmichi/Linza/releases/download/v1.3.0/Lens-1.3.apk) | Android 10 или новее |
+| Телефон | [Lens-android9.apk](https://github.com/SalDaz/mob/releases/download/v1.3-android9/Lens-android9.apk) | Android 9 или новее |
 | Ноутбук | [Lens-1.3.exe](https://github.com/kuzmichi/Linza/releases/download/v1.3.0/Lens-1.3.exe) | Windows x64 с распознаванием русского текста, [.NET Desktop Runtime 9 и ASP.NET Core Runtime 9](https://dotnet.microsoft.com/download/dotnet/9.0) |
-| Проверка файлов | [SHA256SUMS.txt](https://github.com/kuzmichi/Linza/releases/download/v1.3.0/SHA256SUMS.txt) | Сравните результат `Get-FileHash` с нужной строкой |
+| Проверка APK | [SHA256SUMS.txt](https://github.com/SalDaz/mob/releases/download/v1.3-android9/SHA256SUMS.txt) | Сравните результат `Get-FileHash` с нужной строкой |
 
 При обновлении закройте старую программу на ПК и установите APK поверх предыдущей версии. Повторная загрузка локальной модели не нужна.
 
-Исходный код поддерживает сборку для Android 9 (API 28) и новее. Для Android 9 нужен APK, собранный по [инструкции](docs/BUILD.md): опубликованный выше APK 1.3 требует Android 10.
+Эта сборка поддерживает Android 9 (API 28) и новее. APK подписан отдельным локальным ключом и не установится поверх оригинальной версии из `kuzmichi/Linza`. Удаление старой версии стирает её локальные данные. Запуск на реальном телефоне пока не проверен.
 
 <a id="start"></a>
 ## Первый запуск
